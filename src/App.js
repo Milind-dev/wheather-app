@@ -1,10 +1,27 @@
-import logo from "./logo.svg";
+import { useEffect, useState } from "react";
 import "./App.css";
-
+import MainLayout from "./components/MainLayout";
+import SplashScreen from "./components/splash/SplashScreen";
+import Dashboard from "./pages/Dashboard";
 function App() {
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+      return () => clearTimeout(timer);
+    }, 3000);
+  }, []);
+
+  if (loading) {
+    return <SplashScreen />;
+  }
+
   return (
     <div className="App">
-      <h1>wheather app</h1>
+      <MainLayout>
+        <Dashboard />
+      </MainLayout>
     </div>
   );
 }

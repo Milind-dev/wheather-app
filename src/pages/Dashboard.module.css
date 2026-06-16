@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+.weatherContainer {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  padding: 20px;
+  margin: 20px;
+}
+.weatherInfo {
+  border: 2px solid gray;
+  border-radius: 14px;
+  margin-left: 20px;
+  padding: 10px;
+}
+.weatherDetails {
+  border: 2px solid gray;
+  border-radius: 14px;
+  margin-left: 20px;
+  padding: 10px;
+}
+.weatherDay {
+  border: 2px solid gray;
+  border-radius: 14px;
+  margin-left: 20px;
+  padding: 10px;
+}
+.citySelect {
+  border: 2px solid #ccc;
+  border-radius: 14px;
+  padding: 5px 7px;
+}
+.dropdown {
+  border: 2px solid #ccc;
+  border-radius: 14px;
+  padding: 5px 7px;
+}
+/* Tablet */
+@media (max-width: 1024px) {
+  .weatherContainer {
+    gap: 15px;
+  }
+
+  .weatherInfo,
+  .weatherDetails,
+  .weatherDay {
+    min-width: 250px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .weatherContainer {
+    flex-direction: column;
+    padding: 10px;
+    margin: 10px;
+    gap: 10px;
+  }
+
+  .weatherInfo,
+  .weatherDetails,
+  .weatherDay {
+    width: 100%;
+    margin-left: 0;
+    font-size: 12px;
+  }
+
+  .dashboardHeader {
+    font-size: 19px;
+  }
+
+  .citySelect {
+    width: 100%;
+    margin-top: -20%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .weatherContainer {
+    padding: 5px;
+  }
+
+  .weatherInfo,
+  .weatherDetails,
+  .weatherDay {
+    padding: 10px;
+  }
+
+  .citySelect {
+    width: 100%;
+  }
+}
